@@ -1,4 +1,4 @@
 ## Welcome to the WEC wiki!
 
-- [Analytics Plan]()
-- [Processes]()
+- [Analytics Plan](https://github.com/danielsnyder116/wec-code/wiki/Analytics-Plan)
+- [Processes](https://github.com/danielsnyder116/wec-code/wiki/Processes)
