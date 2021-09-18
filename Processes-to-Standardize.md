@@ -13,5 +13,6 @@
 - Excluded List
 - Surveys
 
-
-# Data Analysis
+## Blackbaud
+- Data Entry Consistency
+- Limitations to Manage via Open-Source Database
